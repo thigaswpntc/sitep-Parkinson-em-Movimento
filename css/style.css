@@ -1,0 +1,240 @@
+/* =========================================================
+   Parkinson em Movimento - estilos
+   Mobile primeiro: as regras fora de @media valem para o
+   celular; os blocos @media ajustam para telas maiores.
+   Celular: até 991.98px   |   Desktop: a partir de 992px
+   ========================================================= */
+
+/* ---------- 1. Base ---------- */
+:root{--verde:#4caf50;--verde-escuro:#2d592f;--roxo:#9c27b0;--roxo-escuro:#7b1fa2;--lilas:#e1bee7;--lilas-claro:#f3e9f5;--fundo:#faf7fb}
+body{font-family:'Asap Condensed',sans-serif;background:var(--fundo);font-size:1.15rem}
+.titulo{font-family:'Tenor Sans',serif}
+section,#topo{scroll-margin-top:60px}
+
+/* ---------- 2. Botões gerais ---------- */
+.btn:hover{filter:brightness(.9)}
+.btn-roxo,.btn-roxo:hover{background:var(--roxo-escuro);color:#fff}
+/* Um único formato de botão em todo o site (a cor vem de .btn-roxo ou .btn-light) */
+.btn-principal{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:.5rem 1.75rem;border-radius:.75rem;font-size:1.2rem;font-weight:600;box-shadow:0 2px 4px #0003}
+
+/* ---------- 3. Barra de navegação ---------- */
+.topbar{border-top:3px solid var(--verde);border-bottom:3px solid var(--roxo);padding:.25rem 0}
+.topbar .container{padding-inline:2rem 1.5rem}
+.navbar-brand img{height:30px}
+.navbar-brand .titulo{font-size:1.05rem!important}
+.navbar-toggler{padding:.5rem 0}
+.hamburguer{display:block;width:25px;height:3px;background:var(--roxo);box-shadow:0 -7px var(--roxo),0 7px var(--roxo);margin:7px 0}
+.nav-link{color:#087a37;font-weight:600;font-size:1.15rem}
+@media (min-width:992px){
+  .topbar{border-top-width:8px;border-bottom-width:8px}
+  .topbar .container{padding-inline:.75rem}
+  .navbar-brand img{height:56px}
+}
+
+/* ---------- 4. Topo (hero) ---------- */
+.hero{padding:1rem 16px;overflow:hidden}
+.intro{background:#fff;border:7px solid var(--roxo-escuro);padding:1.1rem 1rem;text-align:center}
+.intro h1{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)} /* escondido, só para leitor de tela */
+.intro p{font-size:1.25rem;line-height:1.55;text-align:left;margin-bottom:1rem}
+.cerebro{width:150px;aspect-ratio:1;object-fit:cover;border:2px solid var(--verde)}
+.btn-saiba{width:100%}
+@media (max-width:991.98px){
+  /* onda de fundo girada na vertical */
+  .hero{position:relative;z-index:0}
+  .hero::before{content:'';position:absolute;top:50%;left:50%;width:1100px;height:600px;background:url(../img/background_home.svg) center/contain no-repeat;transform:translate(-50%,-50%) rotate(90deg);pointer-events:none;z-index:-1}
+}
+@media (min-width:992px){
+  .hero{padding:8rem 0;background:url(../img/background_home.svg) center/cover no-repeat}
+  .hero .row>div:last-child{display:flex;justify-content:center}
+  .faixa{background:var(--roxo);color:#fff}
+  .faixa,.faixa .row{height:170px}
+  .faixa .row{flex-wrap:nowrap;align-items:center;--bs-gutter-y:0}
+  .intro{position:relative;background:none;border:0;padding:0;text-align:left;font-size:1rem}
+  .intro h1{position:static;width:auto;height:auto;clip:auto;overflow:visible;font-size:2.5rem}
+  .intro p{font-size:1.2rem;line-height:1.5;margin:0}
+  .cerebro{width:300px;max-width:100%;flex:none;background:var(--roxo)}
+  .btn-saiba{position:absolute;top:calc(100% + 2rem);left:3rem;width:250px}
+}
+
+/* ---------- 5. Faixa da frase ---------- */
+.frase{background:#000}
+.frase p{font-size:1.15rem}
+@media (min-width:992px){
+  .frase{background:#222}
+  .frase p{font-size:1.4rem}
+}
+
+/* ---------- 6. Condição (círculo + fichas) ---------- */
+#condicao{overflow:hidden}
+.circulo{font-family:'Asap Condensed',sans-serif;font-size:1.3rem;margin:0}
+
+/* Fichas: carrossel deslizante no celular, baralho no desktop */
+.trilho{position:relative;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 12%;scrollbar-width:none}
+.ficha{flex:0 0 100%;scroll-snap-align:center;scroll-snap-stop:always;text-align:center;padding:.6rem 1rem;min-height:400px;font-size:1.15rem;line-height:1.55;border-radius:1rem;transition:transform .3s}
+.ficha h3{font-size:1.65rem;color:var(--titulo)}
+.ficha h3::after{content:'';display:block;width:86px;height:2px;margin:auto;background:var(--verde)}
+.ficha.c1{--titulo:#000;background:#e1bee7;color:#333}
+.ficha.c2{--titulo:#fff;background:#7b1fa2;color:#fff}
+.ficha.c3{--titulo:#fff;background:#9c27b0;color:#fff}
+.ficha.c4{--titulo:#fff;background:#a21cb8;color:#fff}
+.ficha.c5{--titulo:#000;background:#f098ff;color:#000}
+.trilho.js .ficha:not(.ativo){transform:scale(.94);cursor:pointer}
+
+/* Setas */
+.seta{width:48px;height:48px;border:0;background:center/contain no-repeat transparent}
+.seta.esquerda{background-image:url(../img/esquerda.svg)}
+.seta.direita{background-image:url(../img/direita.svg)}
+.seta.esquerda:hover,.seta.esquerda:focus-visible{background-image:url(../img/esquerdaHover.svg)}
+.seta.direita:hover,.seta.direita:focus-visible{background-image:url(../img/direitaHover.svg)}
+
+/* Onda que liga os passos: desenhada pelo js/onda.js atrás dos elementos */
+.historia{position:relative;z-index:0}
+.onda-fluxo{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;-webkit-mask-image:linear-gradient(transparent,#000 3%,#000 94%,transparent);mask-image:linear-gradient(transparent,#000 3%,#000 94%,transparent)}
+
+@media (max-width:991.98px){
+  /* laterais do carrossel somem em degradê */
+  .trilho{--degrade:linear-gradient(to right,transparent 1%,rgba(0,0,0,.12) 3%,rgba(0,0,0,.4) 5.5%,rgba(0,0,0,.75) 8%,#000 11.5%,#000 88.5%,rgba(0,0,0,.75) 92%,rgba(0,0,0,.4) 94.5%,rgba(0,0,0,.12) 97%,transparent 99%);-webkit-mask-image:var(--degrade);mask-image:var(--degrade)}
+  .trilho.js .ficha:not(.ativo)>*{opacity:0}
+}
+@media (min-width:992px){
+  #condicao{overflow:visible}
+  /* Passo a passo em zigue-zague: 1 círculo (esq.) → 2 fichas (dir.) → 3 criação (esq.) → 4 fique por dentro (dir.) */
+  #condicao .row{align-items:flex-start!important}
+  #condicao .row>div:last-child{margin-top:8rem}
+  .circulo{display:flex;align-items:center;justify-content:center;width:300px;height:300px;margin:auto!important;padding:1.5rem;border-radius:50%;border:25px solid transparent;font-family:'Tenor Sans',serif;font-size:1.8rem;background:linear-gradient(var(--verde),var(--verde)) padding-box,radial-gradient(circle,#fff 2px,transparent 3px) 0 0/22px 22px border-box,linear-gradient(#222,#222) border-box;box-shadow:15px 5px 0 18px #777}
+
+  /* Baralho: fichas empilhadas */
+  .carrossel{max-width:390px;margin:40px auto 0}
+  .trilho{display:grid;overflow:visible;scroll-snap-type:none;padding:0}
+  .ficha{grid-area:1/1;margin:0;min-height:0;text-align:left;font-size:1.15rem;border-radius:0;box-shadow:0 0 6px #0002;transition:transform .8s ease}
+  .ficha h3::after{display:none}
+  .trilho.js .ficha:not(.ativo){transform:none}
+  .trilho.js .ficha.posicao-1{transform:translate(0,0);z-index:5}
+  .trilho.js .ficha.posicao-2{transform:translate(10px,-10px);z-index:4}
+  .trilho.js .ficha.posicao-3{transform:translate(20px,-20px);z-index:3}
+  .trilho.js .ficha.posicao-4{transform:translate(30px,-30px);z-index:2}
+  .trilho.js .ficha.posicao-5{transform:translate(40px,-40px);z-index:1}
+  .trilho.js .ficha.saindo-da-frente{transform:translate(40px,calc(-100% - 60px))!important;z-index:6!important}
+  .trilho.js .ficha.entrando-na-frente{transform:translate(40px,calc(-100% - 60px))!important;z-index:1!important}
+}
+
+/* ---------- 7. Sobre o projeto ---------- */
+.projeto{padding-inline:9.3%}
+.caixa{position:relative;background:var(--lilas);padding:.75rem 1rem;text-align:left;font-size:1.15rem;line-height:1.55}
+.caixa h2{font-size:clamp(1.55rem,7.4vw,2rem);text-align:center}
+.criacao{margin-top:.5rem}
+.criacao h2{text-align:left;padding:.2rem 70px .5rem .4rem}
+.foto{position:absolute;top:-20px;right:-14px;width:80px;height:80px;object-fit:cover}
+@media (min-width:992px){
+  #sobre{padding-top:1rem;padding-bottom:5rem!important}
+  #sobre .row>div:last-child{margin-top:19rem}
+  .projeto{padding-inline:.75rem}
+  .caixa{padding:1.25rem;font-size:1.15rem}
+  .caixa h2{font-size:2rem;text-align:left}
+  .criacao{max-width:380px;margin:0 0 0 auto;padding:2rem 1.75rem;background:#222;color:#ddd;text-align:left;line-height:1.7}
+  .foto{width:100px;height:100px;right:-40px}
+  .fique{max-width:340px;margin-inline:auto;background:#fff;border:3px solid var(--verde);text-align:left!important}
+}
+
+/* ---------- 8. Vantagens ---------- */
+.vantagens{background:var(--verde-escuro)}
+.vantagens h2{font-size:1.5rem!important;text-align:center}
+.lista{list-style:none;padding:0;margin:0;line-height:1.6}
+@media (min-width:992px){
+  /* faixa verde clara com pontinhos em cima */
+  .vantagens::before{content:'';display:block;height:60px;background:radial-gradient(circle,#fff 2px,transparent 3px) 0 0/20px 20px repeat,var(--verde)}
+  .vantagens h2{font-size:1.75rem!important;text-align:left}
+  .lista{list-style:disc;padding-left:1.5rem}
+}
+
+/* ---------- 9. Recomendação ---------- */
+.recomendacao{background:var(--lilas)}
+.recomendacao h3{font-size:1.35rem}
+.insta{display:inline-flex;align-items:center;gap:.6rem;min-height:44px;text-decoration:none}
+.insta i{font-size:2rem}
+@media (min-width:992px){
+  .recomendacao h3{font-size:1.25rem}
+}
+
+/* ---------- 10. Botão "voltar ao topo" ---------- */
+.topo-btn{position:relative;font-size:1rem}
+.topo-btn a{font-size:inherit!important}
+.topo-btn a,.topo-btn a:hover{color:#111!important}
+.subir{width:50px;height:50px;background:var(--roxo);color:#fff;font-size:1.8rem;line-height:46px;margin-bottom:4px}
+@media (max-width:991.98px){
+  .topo-btn{margin:1rem 0 0;padding-bottom:1rem}
+  .topo-btn a,.topo-btn a:hover{color:#fff!important}
+}
+@media (min-width:992px){
+  .topo-btn{margin-top:-.8rem;margin-bottom:-2.2rem}
+}
+
+/* ---------- 11. Contato ---------- */
+.contato{background:var(--lilas-claro)}
+.contato p{text-align:left;font-size:1.2rem}
+@media (max-width:991.98px){
+  .contato .container{padding-inline:12px}
+  .contato h2{font-size:clamp(1.7rem,8.4vw,2.2rem);white-space:nowrap}
+}
+@media (min-width:992px){
+  .contato .container{padding-inline:.75rem}
+  .contato .row>.col-lg-4{align-self:center}
+  .contato h2{font-family:'Tenor Sans',serif;font-size:2.6rem;margin-bottom:2rem!important}
+}
+
+/* ---------- 12. Rodapé ---------- */
+footer{font-size:1rem!important}
+
+/* ---------- 13. Pop-up de cadastro ---------- */
+#cadastro .modal-content{background:#fff;border:0;border-radius:0;font-size:1.15rem}
+#cadastro h2{font-size:2.2rem;padding-right:2rem}
+#cadastro .painel{background:#dfc3e5;padding-block:1rem;border-radius:.4rem}
+#cadastro .form-control{border:1px solid #666}
+.fechar{position:absolute;top:0;right:0;width:48px;height:56px;border:0;background:#7b1fa2;color:#fff;font-weight:700;font-size:1.4rem;z-index:2}
+
+/* =========================================================
+   Página de exercícios (exercicios.html)
+   ========================================================= */
+.faixa-ex{background:var(--roxo);padding:1.5rem 1rem;margin-top:1.5rem}
+.faixa-ex h1{font-size:1.6rem}
+.chamada{font-size:1.25rem;margin:2.5rem 0 2rem}
+.exercicio{background:var(--lilas);font-size:1.2rem}
+.exercicio p{text-align:left} /* parágrafo longo lê melhor alinhado à esquerda */
+
+/* Painel de vídeos: a .gaveta abre e fecha animando a altura */
+.linha-painel{margin-top:0!important}
+.gaveta{display:grid;grid-template-rows:0fr;opacity:0;transition:opacity .3s,grid-template-rows .4s .3s}
+.aberto .gaveta{grid-template-rows:1fr;opacity:1;transition:grid-template-rows .6s,opacity .6s}
+.recorte{overflow:hidden;min-height:0}
+.conteudo{background:#fff;border:3px solid var(--roxo-escuro);padding:1.25rem;margin-top:3rem;font-size:1.15rem}
+#lista button{min-height:56px;font-size:1.15rem}
+#lista button.active{background:var(--roxo-escuro);border-color:var(--roxo-escuro)}
+#lista button.active::before{content:'▶ '}
+/* Onda do card até o painel: aparece ao abrir e some ao fechar */
+.grade-ex{position:relative;z-index:0}
+.onda-ex{overflow:visible;-webkit-mask-image:none;mask-image:none;opacity:0;transition:opacity .3s} /* a curva pode passar um pouco da área dos cards sem ser cortada */
+.onda-ex.visivel{opacity:1}
+.onda-ex path{transition:stroke-dashoffset .9s ease}
+/* Onda fininha do topo: passa clarinha atrás da frase e some nas laterais */
+.topo-ex{position:relative;z-index:0;overflow-x:clip} /* evita rolagem lateral se a onda passar da tela */
+.onda-topo{opacity:.9;-webkit-mask-image:linear-gradient(to right,transparent,#000 15%,#000 85%,transparent);mask-image:linear-gradient(to right,transparent,#000 15%,#000 85%,transparent)}
+
+@media (max-width:767.98px){
+  .faixa-ex{margin-top:1rem}
+  .chamada{margin:2.25rem 0 1.5rem}
+  .exercicio .btn{scroll-margin-top:80px}
+  .conteudo{padding:1rem;margin-top:2.5rem}
+  .conteudo .row>div:last-child{order:-1} /* vídeo antes da lista */
+}
+@media (min-width:992px){
+  .faixa-ex{margin-top:4rem;padding:2rem}
+  .faixa-ex h1{font-size:2.5rem}
+  .chamada{margin:3rem 0 4rem}
+  .exercicio{font-size:1.15rem}
+  .conteudo{width:calc((100% + 3rem) * 2 / 3 - 3rem);margin-top:3.5rem}
+}
+
+/* ---------- Impressão: o menu fixo não cobre o conteúdo ---------- */
+@media print{
+  .topbar{position:static}
+}

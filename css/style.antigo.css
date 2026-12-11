@@ -1,0 +1,315 @@
+:root{--verde:#4caf50;--verde-escuro:#2d592f;--roxo:#9c27b0;--roxo-escuro:#7b1fa2;--lilas:#e1bee7;--card:clamp(233px,54%,300px)}
+body{font-family:'Asap Condensed',sans-serif;background:#d9d9d9}
+.titulo{font-family:'Tenor Sans',serif}
+section,#topo{scroll-margin-top:60px}
+.topbar{border-top:3px solid var(--verde);border-bottom:3px solid var(--roxo);padding:.25rem 0}
+.topbar .container{padding-inline:2rem 1.5rem}
+.navbar-brand img{height:30px}
+.navbar-brand .titulo{font-size:1.05rem!important}
+.navbar-toggler{padding:.5rem 0}
+.hamburguer{display:block;width:25px;height:3px;background:var(--roxo);box-shadow:0 -7px var(--roxo),0 7px var(--roxo);margin:7px 0}
+.nav-link{color:#087a37;font-weight:600}
+.hero{padding:.9rem 22px .6rem;overflow:hidden}
+.intro{background:#fff;border:7px solid var(--roxo-escuro);padding:.5rem .4rem .3rem;text-align:center}
+.intro h1{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.intro p{font-size:.69rem;line-height:1.35;text-align:justify;margin-bottom:.25rem}
+.cerebro{width:113px;aspect-ratio:1;object-fit:cover;border:2px solid var(--verde)}
+.btn-saiba{background:var(--lilas);font-size:.7rem;text-transform:uppercase;padding:.15rem 1rem;box-shadow:0 2px 4px #0004}
+.frase{background:#000}
+.frase p{font-size:.72rem}
+.frase small{font-size:.65rem}
+#condicao{overflow:hidden}
+.circulo{font-family:'Asap Condensed',sans-serif;font-size:1.3rem;margin:0}
+#slides{position:relative}
+#slides::before,#slides::after{content:'';position:absolute;top:13px;bottom:68px;width:calc(50% - var(--card)/2 - 9px);background:var(--roxo-escuro)}
+#slides::before{left:0}
+#slides::after{right:0}
+.carousel-inner{width:var(--card);margin:auto}
+.ficha{background:#a037b0;color:#fff;text-align:center;padding:.6rem 1rem;min-height:400px;font-size:.92rem;line-height:1.45}
+.ficha h3{color:#eedcf2;font-size:1.65rem}
+.ficha h3::after{content:'';display:block;width:86px;height:2px;margin:auto;background:var(--verde)}
+#slides .carousel-indicators{position:static;margin:.75rem 0 0;gap:6px}
+#slides .carousel-indicators button{width:10px;height:10px;border-radius:50%;border:0;background:var(--verde)}
+.projeto{padding-inline:9.3%}
+.caixa{position:relative;background:var(--lilas);padding:.4rem .8rem;text-align:justify;font-size:.95rem;line-height:1.45}
+.caixa h2{font-size:clamp(1.55rem,7.4vw,2rem);text-align:center}
+.criacao{margin-top:.5rem}
+.criacao h2{text-align:left;padding:.2rem 70px .5rem .4rem}
+.foto{position:absolute;top:-20px;right:-14px;width:80px;height:80px;object-fit:cover}
+.btn-cadastro,.btn-cadastro:hover{background:var(--verde);color:#fff;border-radius:2rem;font-size:.7rem;text-transform:uppercase;font-family:Roboto,sans-serif;margin-top:.4rem!important}
+.vantagens{background:var(--verde-escuro)}
+.vantagens h2{font-size:.98rem!important;text-align:center}
+.vantagens p{max-width:11rem}
+.lista{list-style:none;padding:0;margin:0;line-height:1.45}
+.topo-btn{position:relative;margin-bottom:-2.2rem;margin-top:-.8rem;text-transform:uppercase;font-size:.6rem}
+.topo-btn a{font-size:inherit!important}
+.topo-btn a,.topo-btn a:hover{color:#111!important}
+.subir{width:50px;height:50px;background:var(--roxo);color:#fff;font-size:1.8rem;line-height:46px;margin-bottom:4px}
+.recomendacao{background:var(--lilas)}
+.contato{background:#d9d9d9}
+.contato .container{padding-inline:30px}
+.contato h2{font-size:clamp(1.6rem,7.4vw,2rem);text-transform:uppercase}
+.contato p{text-align:justify}
+.contato .form-label{font-size:.75rem;padding-left:.5rem}
+.contato .form-label::after{content:':'}
+.contato .form-control{background:var(--lilas);border:0;border-radius:2rem;font-size:.7rem;padding:.4rem .6rem}
+.contato .btn{border-radius:2rem;font-size:.7rem;padding:.4rem .7rem;text-transform:uppercase}
+.btn-roxo,.btn-roxo:hover{background:var(--roxo-escuro);color:#fff}
+.btn:hover{filter:brightness(.9)}
+footer{font-size:.7rem!important}
+@media (min-width:992px){
+  .hero{padding:7rem 0;background:url(../img/background_home.svg) center/cover no-repeat}
+  .faixa{background:var(--roxo);color:#fff;height:140px}
+  .faixa .row{height:140px}
+  .intro{position:relative;background:none;border:0;padding:0;text-align:left;font-size:1rem}
+  .intro h1{position:static;width:auto;height:auto;clip:auto;overflow:visible}
+  .intro p{text-align:left;margin:0}
+  .btn-saiba{position:absolute;top:calc(100% + 1.5rem);left:3rem;width:250px}
+  .cerebro{max-width:300px}
+  .historia{background:url(../img/sobreparkinson.svg) left top/75% 75% no-repeat}
+  .circulo{display:flex;align-items:center;justify-content:center;width:250px;height:250px;padding:2rem;border-radius:50%;background:var(--verde);box-shadow:0 0 0 25px #222,15px 5px 0 35px #777}
+  .ficha{background:var(--lilas);color:#222;text-align:left;margin:0 18px 18px 0;box-shadow:6px -6px 0 var(--roxo-escuro),12px -12px 0 var(--roxo),18px -18px 0 #e879f9}
+  .ficha h3{text-decoration:none}
+  .carousel-inner{padding-top:18px}
+  .seta{width:40px;height:40px;border:0;background:center/contain no-repeat transparent}
+  .esquerda{background-image:url(../img/esquerda.svg)}
+  .esquerda:hover,.esquerda:focus-visible{background-image:url(../img/esquerdaHover.svg)}
+  .direita{background-image:url(../img/direita.svg)}
+  .direita:hover,.direita:focus-visible{background-image:url(../img/direitaHover.svg)}
+  .projeto{background:url(../img/sobreprojeto.svg) center bottom/75% no-repeat}
+  .caixa h2{text-transform:uppercase}
+  .criacao{background:#222;color:#ddd;text-align:left}
+  .foto{width:100px;height:100px;right:-40px}
+  .fique{background:#fff;border:3px solid var(--verde)}
+  .btn-cadastro,.btn-cadastro:hover{background:var(--roxo-escuro);border-radius:.4rem}
+  .vantagens{border-top:60px solid transparent;background:radial-gradient(circle,#fff 2px,transparent 3px) 0 20px/25px 60px repeat-x,linear-gradient(var(--verde) 60px,var(--verde-escuro) 60px) border-box}
+  .lista{list-style:disc;padding-left:1.5rem}
+
+  .topbar .container{padding-inline:.75rem}
+  .navbar-brand img{height:56px}
+  .intro p{font-size:1rem}
+  .btn-saiba{font-size:1rem;padding:.35rem 1rem}
+  .frase p{font-size:1.15rem}
+  .circulo{font-family:'Tenor Sans',serif;margin:auto!important}
+  #slides::before,#slides::after{display:none}
+  .carousel-inner{width:auto}
+  .ficha{min-height:0;font-size:1.05rem}
+  .ficha h3{color:inherit}
+  .ficha h3::after{display:none}
+  .projeto{padding-inline:.75rem}
+  .caixa{padding:1.25rem;font-size:1.1rem}
+  .caixa h2,.criacao h2{text-align:left}
+  .btn-cadastro,.btn-cadastro:hover{font-size:1rem;margin-top:1rem!important}
+  .vantagens h2{font-size:1.5rem!important;text-align:left}
+  .vantagens p{max-width:none}
+  .contato{background:#bdbdbd}
+  .contato .container{padding-inline:.75rem}
+  .contato h2{font-family:'Tenor Sans',serif;text-transform:none}
+  .contato .form-label::after{content:none}
+  .contato .form-control{background:#d9d9d9;border-radius:.4rem;font-size:.9rem}
+  .contato .btn{border-radius:.4rem;font-size:.9rem;text-transform:none}
+}
+
+/* Topo com letras maiores (público 60+) */
+.hero{padding:1rem 16px}
+.intro{padding:1.1rem 1rem}
+.intro p{font-size:1.25rem;line-height:1.55;text-align:left;margin-bottom:1rem}
+.btn-saiba{display:inline-flex;align-items:center;justify-content:center;width:100%;min-height:56px;font-size:1.2rem;font-weight:600}
+.cerebro{width:150px}
+@media (min-width:992px){
+  .hero{padding:7rem 0}
+  .intro{padding:0}
+  .intro p{font-size:1rem;line-height:1.35;margin:0}
+  .btn-saiba{width:250px;min-height:0;font-size:1rem;font-weight:400}
+  .cerebro{width:100%}
+}
+
+/* Carrossel */
+.trilho{position:relative;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 12%;scrollbar-width:none}
+.trilho .ficha{flex:0 0 100%;scroll-snap-align:center;scroll-snap-stop:always;font-size:1.15rem;line-height:1.55;border-radius:1rem;transition:transform .3s}
+.trilho.js .ficha:not(.ativo){transform:scale(.94);cursor:pointer}
+.trilho.js .ficha:not(.ativo)>*{opacity:.4}
+.trilho .ficha h3{color:var(--titulo)}
+.trilho .c1{--titulo:#000;background:#e1bee7;color:#333}
+.trilho .c2{--titulo:#fff;background:#7b1fa2;color:#fff}
+.trilho .c3{--titulo:#fff;background:#9c27b0;color:#fff}
+.trilho .c4{--titulo:#fff;background:#a21cb8;color:#fff}
+.trilho .c5{--titulo:#000;background:#f098ff;color:#000}
+.seta{width:48px;height:48px;border:0;background:center/contain no-repeat transparent}
+.recomendacao{font-size:1.25rem}
+.recomendacao h3{font-size:1.35rem}
+.insta{display:inline-flex;align-items:center;gap:.6rem;min-height:44px;text-decoration:none}
+.insta i{font-size:2rem}
+
+@media (max-width:991.98px){
+  .topo-btn{margin:1rem 0 0;padding-bottom:1rem}
+  .topo-btn a,.topo-btn a:hover{color:#fff!important}
+  .contato .container{padding-inline:12px}
+  .contato h2{font-size:clamp(1.7rem,8.4vw,2.2rem);white-space:nowrap}
+  .contato p{font-size:1.15rem}
+  .contato .form-label,.contato .form-control,.contato .btn{font-family:'Tenor Sans',serif}
+  .contato .form-control{height:40px;text-align:center;font-size:.72rem;padding-inline:.3rem}
+  .contato .btn{height:40px}
+}
+@media (min-width:992px){
+  .carrossel{margin:18px 18px 0 0;box-shadow:6px -6px 0 var(--roxo-escuro),12px -12px 0 var(--roxo),18px -18px 0 #e879f9}
+  .trilho{padding:0}
+  .trilho .ficha{margin:0;box-shadow:none;border-radius:0;font-size:1.05rem}
+  .trilho.js .ficha:not(.ativo){transform:none}
+}
+
+/* Ondas: somente no mobile */
+@media (max-width:991.98px){
+  .hero{position:relative;z-index:0;overflow:hidden}
+  .hero::before,.historia::before{content:'';position:absolute;top:50%;left:50%;background:center/contain no-repeat;transform:translate(-50%,-50%) rotate(90deg);pointer-events:none;z-index:-1}
+  .hero::before{width:1100px;height:600px;background-image:url(../img/background_home.svg)}
+  .historia{position:relative;z-index:0;overflow:hidden}
+  .historia::before{width:192vw;height:160vw;background-image:url(../img/sobreparkinson.svg)}
+}
+
+/* Ajustes: onda mais fina e bordas esmaecidas no carrossel */
+@media (max-width:991.98px){
+  .historia::before{transform:translate(-50%,-50%) rotate(90deg) scaleX(.45)}
+  .trilho{-webkit-mask-image:linear-gradient(to right,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(to right,transparent,#000 12%,#000 88%,transparent)}
+}
+
+/* Laterais do carrossel somem em degradê */
+@media (max-width:991.98px){
+  .trilho{--degrade:linear-gradient(to right,transparent 1%,rgba(0,0,0,.12) 3%,rgba(0,0,0,.4) 5.5%,rgba(0,0,0,.75) 8%,#000 11.5%,#000 88.5%,rgba(0,0,0,.75) 92%,rgba(0,0,0,.4) 94.5%,rgba(0,0,0,.12) 97%,transparent 99%);-webkit-mask-image:var(--degrade);mask-image:var(--degrade)}
+  .trilho.js .ficha:not(.ativo)>*{opacity:0}
+}
+
+/* Pop-up de cadastro */
+#cadastro .modal-content{background:#d9d9d9;border:0;border-radius:0;font-size:1.15rem}
+#cadastro h2{font-size:2.2rem;padding-right:2rem}
+#cadastro .painel{background:#dfc3e5;padding-block:1rem;border-radius:.4rem}
+#cadastro .form-control{border:1px solid #666}
+#cadastro .btn{border-radius:0}
+.fechar{position:absolute;top:0;right:0;width:48px;height:56px;border:0;background:#7b1fa2;color:#fff;font-weight:700;font-size:1.4rem;z-index:2}
+.contato .btn.btn-abrir{height:auto;min-height:56px;font-size:1.2rem}
+
+/* Revisão do desktop conforme desktop.pdf */
+@media (min-width:992px){
+  .topbar{border-top-width:8px;border-bottom-width:8px}
+  .hero{padding:8rem 0;overflow:hidden}
+  .faixa,.faixa .row{height:170px}
+  .faixa .row{flex-wrap:nowrap;align-items:center;--bs-gutter-y:0}
+  .hero .row>div:last-child{display:flex;justify-content:center}
+  .hero .cerebro{width:300px;max-width:100%;flex:none;background:var(--roxo)}
+  .intro h1{font-size:2.5rem}
+  .btn-saiba{top:calc(100% + 2rem)}
+  .frase{background:#222}
+  .circulo{width:300px;height:300px;font-size:1.8rem;padding:1.5rem;border:25px solid transparent;background:linear-gradient(var(--verde),var(--verde)) padding-box,radial-gradient(circle,#fff 2px,transparent 3px) 0 0/22px 22px border-box,linear-gradient(#222,#222) border-box;box-shadow:15px 5px 0 18px #777}
+  .trilho.js .ficha:not(.ativo)>*{opacity:1}
+  .caixa h2,.criacao h2{font-size:2rem}
+  .recomendacao{font-size:1rem}
+  .recomendacao h3{font-size:1.15rem}
+  .contato h2{font-size:2.6rem;margin-bottom:2rem!important}
+  .contato p{text-align:left;font-size:1.2rem}
+  .contato .row>.col-lg-4{align-self:center}
+  footer{font-size:.9rem!important}
+}
+
+/* Ondas com tamanho fixo e caixas mais afastadas (desktop) */
+@media (min-width:992px){
+  .historia{background:url(../img/sobreparkinson.svg) left calc(50% - 240px) top 0/820px auto no-repeat,url(../img/sobreprojeto.svg) left calc(50% - 40px) bottom 0/640px auto no-repeat}
+  .projeto{background:none}
+  #sobre{padding-top:8rem;padding-bottom:6rem!important}
+  .criacao{max-width:380px;min-height:540px;margin:0 0 0 auto;padding:2rem 1.75rem;line-height:1.7}
+}
+
+/* Fluxo da onda: cards mais baixos, "criação" sobre o fim da primeira onda */
+@media (min-width:992px){
+  .historia{background-position:left calc(50% - 80px) top 0,left calc(50% - 40px) bottom 0}
+  #condicao .row>div:last-child{margin-top:6.5rem}
+  #sobre{padding-top:4rem}
+  .criacao{margin:0 auto 0 0}
+  .fique{max-width:340px;margin-inline:auto;text-align:left!important}
+}
+
+/* Primeira onda maior, preenchendo o vão como no desktop.pdf */
+@media (min-width:992px){
+  .historia{background-size:980px auto,640px auto}
+}
+
+/* Esconde as pontas da primeira onda sob a faixa preta (desktop) */
+@media (min-width:992px){
+  .historia{background-position:left calc(50% - 80px) top -75px,left calc(50% - 40px) bottom 0}
+}
+
+/* Setas sempre visíveis */
+.seta.esquerda{background-image:url(../img/esquerda.svg)}
+.seta.direita{background-image:url(../img/direita.svg)}
+.seta.esquerda:hover,.seta.esquerda:focus-visible{background-image:url(../img/esquerdaHover.svg)}
+.seta.direita:hover,.seta.direita:focus-visible{background-image:url(../img/direitaHover.svg)}
+
+/* Baralho (desktop) */
+@media (min-width:992px){
+  #condicao{overflow:visible}
+  .carrossel{max-width:390px;margin:40px auto 0;box-shadow:none}
+  .trilho{display:grid;overflow:visible;scroll-snap-type:none}
+  .trilho .ficha{grid-area:1/1;transition:transform .8s ease;box-shadow:0 0 6px #0002}
+  .trilho.js .ficha.posicao-1{transform:translate(0,0);z-index:5}
+  .trilho.js .ficha.posicao-2{transform:translate(10px,-10px);z-index:4}
+  .trilho.js .ficha.posicao-3{transform:translate(20px,-20px);z-index:3}
+  .trilho.js .ficha.posicao-4{transform:translate(30px,-30px);z-index:2}
+  .trilho.js .ficha.posicao-5{transform:translate(40px,-40px);z-index:1}
+  .trilho.js .ficha.saindo-da-frente{transform:translate(40px,calc(-100% - 60px))!important;z-index:6!important}
+  .trilho.js .ficha.entrando-na-frente{transform:translate(40px,calc(-100% - 60px))!important;z-index:1!important}
+}
+
+/* Bolinhas somente sobre a faixa verde clara (desktop) */
+@media (min-width:992px){
+  .vantagens{border-top:0;background:var(--verde-escuro)}
+  .vantagens::before{content:'';display:block;height:60px;background:radial-gradient(circle,#fff 2px,transparent 3px) center/25px 60px repeat-x,var(--verde)}
+}
+
+/* Pontinhos repetidos em toda a faixa verde clara */
+@media (min-width:992px){
+  .vantagens::before{background:radial-gradient(circle,#fff 2px,transparent 3px) 0 0/20px 20px repeat,var(--verde)}
+}
+
+/* Página de exercícios */
+.faixa-ex{background:var(--roxo);padding:1.5rem 1rem;margin-top:1.5rem}
+.faixa-ex h1{font-size:1.6rem}
+.chamada{font-size:1.25rem;margin:1.5rem 0 2rem}
+.exercicio{background:var(--lilas);font-size:1.2rem}
+.exercicio .btn{min-height:56px;font-size:1.2rem}
+@media (min-width:992px){
+  .faixa-ex{margin-top:4rem;padding:2rem}
+  .faixa-ex h1{font-size:2.5rem}
+  .chamada{margin:2rem 0 5rem}
+  .exercicio{font-size:1.05rem}
+}
+
+/* Painel de vídeos */
+.linha-painel{margin-top:0!important}
+.painel{display:grid;grid-template-rows:0fr;opacity:0;transition:opacity .3s,grid-template-rows .4s .3s}
+.aberto .painel{grid-template-rows:1fr;opacity:1;transition:grid-template-rows .6s,opacity .6s}
+.recorte{overflow:hidden;min-height:0}
+.conteudo{background:#fff;border:3px solid var(--roxo-escuro);padding:1.25rem;margin-top:1.5rem;font-size:1.15rem}
+#lista button{min-height:56px;font-size:1.15rem}
+#lista button.active{background:var(--roxo-escuro);border-color:var(--roxo-escuro)}
+#lista button.active::before{content:'▶ '}
+@media (min-width:992px){
+  .conteudo{width:calc((100% + 3rem) * 2 / 3 - 3rem);margin-top:2rem}
+}
+/* Hover do "Saiba mais" */
+.btn-saiba{color:#222}
+.btn-saiba:hover,
+.btn-saiba:focus-visible,
+.btn-saiba:active{
+  background:#ce93d8;
+  color:#000;
+  border-color:var(--verde);
+  filter:none;
+}
+
+/* Página de exercícios no celular */
+@media (max-width:767.98px){
+  .faixa-ex{margin-top:1rem}
+  .chamada{margin:1rem 0 1.5rem}
+  .exercicio .btn{scroll-margin-top:80px}
+  .conteudo{padding:1rem;margin-top:1rem}
+  .conteudo .row>div:last-child{order:-1} /* vídeo antes da lista */
+}
